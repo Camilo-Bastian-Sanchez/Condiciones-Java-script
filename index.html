@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Desafío 2 - Condiciones</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- ======================= HOME ======================= -->
+  <div id="home" class="pantalla activa">
+    <h1>Desafío 2 - Condiciones</h1>
+    <p>Elige un ejercicio:</p>
+    <button onclick="mostrarPantalla('desafio1')">Desafío 1</button>
+    <button onclick="mostrarPantalla('desafio2')">Desafío 2</button>
+    <button onclick="mostrarPantalla('desafio3')">Desafío 3</button>
+  </div>
+
+  <!-- ======================= DESAFIO 1 ======================= -->
+  <div id="desafio1" class="pantalla">
+    <h1>Desafío 1: Borde en la imagen</h1>
+    <img id="imagen" src="assets/img/tienda.png" alt="Tienda" width="200" height="200">
+    <div class="btnVolver">
+      <button onclick="mostrarPantalla('home')">⟵ Volver al inicio</button>
+    </div>
+  </div>
+
+  <!-- ======================= DESAFIO 2 ======================= -->
+  <div id="desafio2" class="pantalla">
+    <h1>Desafío 2: Stickers</h1>
+    <p>Puedes llevar hasta 10 stickers en total</p>
+
+    <div class="stickers">
+      <div>
+        <img src="assets/img/mazo.png" width="120" height="120" alt="sticker mazo">
+        <br>
+        <input type="number" id="sticker1" value="0">
+      </div>
+      <div>
+        <img src="assets/img/libro-de-leyes.png" width="120" height="120" alt="sticker libro de leyes">
+        <br>
+        <input type="number" id="sticker2" value="0">
+      </div>
+      <div>
+        <img src="assets/img/detective.png" width="120" height="120" alt="sticker detective">
+        <br>
+        <input type="number" id="sticker3" value="0">
+      </div>
+    </div>
+
+    <br>
+    <button id="btnVerificar">Verificar</button>
+    <p id="resultadoStickers"></p>
+
+    <div class="btnVolver">
+      <button onclick="mostrarPantalla('home')">⟵ Volver al inicio</button>
+    </div>
+  </div>
+
+  <!-- ======================= DESAFIO 3 ======================= -->
+  <div id="desafio3" class="pantalla">
+    <h1>Desafío 3: Password con selects</h1>
+    <select id="select1"></select>
+    <select id="select2"></select>
+    <select id="select3"></select>
+    <br><br>
+    <button id="btnIngresar">Ingresar</button>
+    <p id="resultadoPassword"></p>
+
+    <div class="btnVolver">
+      <button onclick="mostrarPantalla('home')">⟵ Volver al inicio</button>
+    </div>
+  </div>
+
+  <script src="assets/js/scripts.js"></script>
+
+</body>
+</html>

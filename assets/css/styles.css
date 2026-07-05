@@ -1,0 +1,32 @@
+tyles · CSS
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 30px;
+}
+ 
+.pantalla {
+  display: none;
+}
+ 
+.pantalla.activa {
+  display: block;     
+}
+ 
+button {
+  padding: 8px 16px;
+  margin: 5px;
+  cursor: pointer;
+}
+ 
+.stickers {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+ 
+.btnVolver {
+  margin-top: 30px;
+}
+ 
